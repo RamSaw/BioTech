@@ -33,5 +33,17 @@ answer and it is the one that tells us what to look at next.
 1. Why is the geometric mean, not the arithmetic mean, used to aggregate repeated affinity
    measurements?
 1. Why does a random train/test split inflate performance on a peptide dataset?
+1. Both ends of the MHC groove are closed. What does that force about peptide length, and what
+   must a longer peptide that still binds be doing?
+1. Which side chains of a bound peptide touch the MHC protein, and which touch nothing? What
+   follows for how much each position can contribute to binding?
+1. Suppose one assay reports 5 nM and another 5,000 nM for the same peptide. What is the arithmetic
+   mean doing to those two numbers, in log terms?
+1. When is a random train/test split the honest measurement of a model, and not a flaw?
+1. AUPRC falls from 0.95 on original positives to 0.78 on shuffled positives. What do you conclude?
+1. What has to be true about binding for a position weight matrix, which sums one score per
+   position, to be a reasonable model? Name a physical situation in the groove where it fails.
+1. A PWM column has a zero count for some amino acid. What goes wrong when counts become log
+   scores, and what does the fix cost?
 
 ## Retired
